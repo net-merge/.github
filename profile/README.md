@@ -54,9 +54,16 @@ curl -fsSL https://raw.githubusercontent.com/net-merge/net-merge/main/install.sh
 
 - **[net-merge](https://github.com/net-merge/net-merge)**: the app for Windows, macOS and Linux
 - **[android](https://github.com/net-merge/android)**: the Android app
+- **[isp-api](https://github.com/net-merge/isp-api)**: the provider, country and city of an IP address, as a free JSON API at [isp-api.net-merge.org](https://isp-api.net-merge.org/). No key, no logs. net-merge uses it to name each connection's provider
 - **[website](https://github.com/net-merge/website)**: the source of [net-merge.org](https://net-merge.org), and the Linux package server
 - **[homebrew-tap](https://github.com/net-merge/homebrew-tap)**: `brew install net-merge/tap/net-merge`
 
-Need to choose the connection for each app? Try [RoutEngine](https://routengine.net/?utm_source=net-merge&utm_medium=org-profile), by the same developer: per-app routing, speed limits and data caps for Windows, macOS and Linux.
+## Also by the same developer
+
+| | What it does | Price |
+|---|---|---|
+| **[net-merge](https://net-merge.org)** | Uses all your internet connections at once: Wi-Fi, Ethernet, mobile data and phone tethers share the load | Free, open source |
+| **[RoutEngine](https://routengine.net/?utm_source=net-merge&utm_medium=org-profile)** | Chooses which connection each app uses: per-app routing, speed limits and data caps, for Windows, macOS and Linux | Free edition; Pro for unlimited apps |
+| **[isp-api](https://isp-api.net-merge.org/)** | Tells which provider, country and city an IP address belongs to: `curl https://isp-api.net-merge.org/` | Free; businesses are asked to [donate](https://ko-fi.com/champdev) |
 
 Want to help? Read [CONTRIBUTING](https://github.com/net-merge/net-merge/blob/main/CONTRIBUTING.md). Questions: hello@net-merge.org.
